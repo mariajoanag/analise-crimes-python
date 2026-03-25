@@ -1,0 +1,57 @@
+RELATORIO DE CRIMES
+
+Tipos de crimes mais comuns:
+Primary Type
+THEFT                  242
+NARCOTICS              192
+BATTERY                178
+DECEPTIVE PRACTICE     113
+CRIMINAL DAMAGE        113
+OTHER OFFENSE           82
+ASSAULT                 70
+ROBBERY                 51
+MOTOR VEHICLE THEFT     37
+BURGLARY                34
+Name: count, dtype: int64
+
+Regiões mais perigosas:
+District
+11.0    102
+7.0      92
+8.0      79
+6.0      66
+4.0      64
+1.0      63
+18.0     63
+9.0      61
+10.0     57
+2.0      57
+Name: count, dtype: int64
+
+Crimes por tipo:
+Primary Type
+THEFT                               242
+NARCOTICS                           192
+BATTERY                             178
+DECEPTIVE PRACTICE                  113
+CRIMINAL DAMAGE                     113
+OTHER OFFENSE                        82
+ASSAULT                              70
+ROBBERY                              51
+MOTOR VEHICLE THEFT                  37
+BURGLARY                             34
+CRIMINAL TRESPASS                    31
+WEAPONS VIOLATION                    19
+OFFENSE INVOLVING CHILDREN           14
+CRIM SEXUAL ASSAULT                  12
+PUBLIC PEACE VIOLATION                9
+SEX OFFENSE                           6
+HOMICIDE                              6
+PROSTITUTION                          4
+INTERFERENCE WITH PUBLIC OFFICER      3
+KIDNAPPING                            2
+STALKING                              1
+OBSCENITY                             1
+GAMBLING                              1
+INTIMIDATION                          1
+Name: count, dtype: int64
